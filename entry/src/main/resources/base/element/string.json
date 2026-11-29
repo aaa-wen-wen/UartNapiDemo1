@@ -1,0 +1,32 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "赛博宠物办"
+    },
+    {
+      "name": "internet_permission_reason",
+      "value": "用于AI对话功能，连接DeepSeek大模型API"
+    },
+    {
+      "name": "microphone_permission_reason",
+      "value": "用于语音互动功能"
+    },
+    {
+      "name": "camera_permission_reason",
+      "value": "用于摄像头采集和主人互动"
+    },
+    {
+      "name": "network_info_permission_reason",
+      "value": "用于获取本机IP地址以支持网络通信配置"
+    }
+  ]
+}

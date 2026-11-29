@@ -1,0 +1,17 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/Home",
+    "pages/DiningRoom",
+    "pages/Bedroom",
+    "pages/Playroom",
+    "pages/Kitchen",
+    "pages/SecondFloor",
+    "pages/Interaction",
+    "pages/Status",
+    "pages/Settings",
+    "pages/UartDemo",
+    "pages/NetworkConfig",
+    "pages/SensorData"
+  ]
+}
